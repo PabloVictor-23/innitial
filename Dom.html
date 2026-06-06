@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dom</title>
+</head>
+<body>
+    <h1 name="f">Iniciando DOM</h1>
+    <p class = "c">Aqui vai o resultado</p>
+    <p name="f">Dom + Javascript</p>
+    <div id="msg">Clique Aqui</div>
+
+        <SCRIPT>
+    
+         var p1= document.getElementsByTagName('p')[0]
+         var p2= document.getElementsByTagName('p')[1]
+         p1.style.color = 'red';
+         document.write(p2.innerHTML);
+         var mens = document.getElementById('msg');
+         mens.innerText='estou aguardando......';
+         mens.style.color = 'red'; 
+         var fundo= document.getElementsByName('f')[0]
+         var cor = document.getElementsByClassName('c')[0]
+         fundo.style.background='Blue';
+         cor.style.background='pink';
+         fundo.style.color='white';
+         var dom = document.getElementsByName('d')[1]
+         dom.style.background='orange'
+         </SCRIPT>
+
+
+    
+</body>
+</html>
